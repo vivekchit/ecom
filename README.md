@@ -66,7 +66,7 @@ lib/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/product_catalog.git
+git clone https://github.com/vivekchit/ecom.git
 cd product_catalog
 
 # 2. Install dependencies
